@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+🏡 Beauty Homes Real Estate Website
 
-## Getting Started
+Beauty Homes is a modern, responsive, and dynamic real estate platform built with Next.js, Tailwind CSS, and Framer Motion — integrated with Supabase as a backend for managing properties.
+The platform showcases featured lands and houses, offers real estate investment tips, and enables smooth communication between clients and the company.
 
-First, run the development server:
+🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+🏠 Dynamic Property Listings — Fetches new lands on the homepage and all lands on the properties page directly from Supabase
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+✍️ Admin Dashboard — Admin can add, update, and delete property details via Supabase forms
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+🎞️ Hero Carousel — Full-screen hero slider with responsive images and animated text
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+🗺️ Contact Section — Integrated Google Map preview, company details, and form (EmailJS planned)
 
-## Learn More
+💬 Testimonials — Auto-sliding customer feedback with manual navigation
 
-To learn more about Next.js, take a look at the following resources:
+📖 Investment Tips Section — Accordion-style guide showing real estate tips and mistakes to avoid
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+📩 Partner Subscription Form — Users can join and earn commission per sale
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+💻 Fully Responsive — Optimized layout for mobile, tablet, and desktop
 
-## Deploy on Vercel
+Technologies Used
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Next.js 14 – Server-side rendering, routing, and performance
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Tailwind CSS v4 – Modern, responsive, utility-first styling
+
+Framer Motion – Animations and smooth transitions
+
+Supabase – Database and backend for storing property data
+
+EmailJS (planned) – To send messages from contact form
+
+Google Maps Embed API – Map visualization for the contact section
+
+Setup Instructions
+
+Clone the repository
+
+git clone https://github.com/franklin-oks/RealEstateNextjs.git
+cd beauty-homes
+
+Install dependencies
+
+npm install
